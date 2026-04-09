@@ -1,0 +1,5 @@
+APK/*.apk
+APK/*.idsig
+*.keystore
+Thumbs.db
+.DS_Store
